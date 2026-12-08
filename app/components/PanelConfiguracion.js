@@ -29,6 +29,11 @@ export default function PanelConfiguracion({
             Entrar a Ajustes
           </button>
         </form>
+
+        <p className="text-xs text-asfalto-400 text-center">
+          Nota para la profesora: la clave de Ajustes es <b className="text-asfalto-200">1234</b>
+        </p>
+        
         {mensajeAjustes && <p className={`text-sm ${mensajeAjustes.esError ? "text-lleno" : "text-libre"}`}>{mensajeAjustes.texto}</p>}
       </section>
     );
